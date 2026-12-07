@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: cloud-rel-api:v1.0.0
+          image: chanidukarunarathna/cloud-rel-api:v1.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
