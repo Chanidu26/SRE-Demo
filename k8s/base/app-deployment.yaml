@@ -61,19 +61,3 @@ spec:
             limits:
               cpu: "500m"
               memory: "256Mi"
----
-#service
-apiVersion: v1
-kind: Service
-metadata:
-  name: api
-  namespace: cloud-rel
-  labels:
-    app: api
-spec:
-  selector:
-    app: api
-  ports:
-    - name: http
-      port: 8000
-      targetPort: 8000

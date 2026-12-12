@@ -1,0 +1,12 @@
+# base/kustomization.yaml
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: cloud-rel
+
+resources:
+  - namespace.yaml
+  - db-deployment.yaml
+  - db-service.yaml
+  - app-deployment.yaml
+  - app-service.yaml

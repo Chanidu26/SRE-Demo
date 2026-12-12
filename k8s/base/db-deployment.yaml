@@ -32,16 +32,3 @@ spec:
           envFrom:
             - secretRef:
                 name: postgres-secret
-          # NOTE: No persistent volume for the 2-day sprint (keep it simple)
----
-apiVersion: v1
-kind: Service
-metadata:
-  name: postgres
-  namespace: cloud-rel
-spec:
-  selector:
-    app: postgres
-  ports:
-    - port: 5432
-      targetPort: 5432
