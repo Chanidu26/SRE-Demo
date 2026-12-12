@@ -2,9 +2,9 @@ apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
   name: api-servicemonitor
-  namespace: observability
+  namespace: monitoring
   labels:
-    release: monitoring
+    release: prometheus
 spec:
   namespaceSelector:
     matchNames:
