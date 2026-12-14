@@ -1,10 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# kubectl apply -k overlays/dev/
-
-# kubectl apply -k overlays/prod/
-
+# deploy base application k8s resources
 kubectl apply -k k8s/base/
 
 ## helm install prometheus
@@ -16,6 +13,7 @@ kubectl create namespace monitoring
 
 helm install prometheus prometheus-community/kube-prometheus-stack \
   --namespace monitoring \
-  -f observability/custom-values.yaml
+  -f custom-values.yaml
 
-kubectl apply -f observability/monitor.yaml
+# deploy observability k8s resources
+kubectl apply -k observability/
