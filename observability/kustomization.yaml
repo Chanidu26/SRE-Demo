@@ -5,6 +5,6 @@ namespace: monitoring
 
 resources:
   - monitor.yaml
+  - alerts.yml
   - email-secrets.yml
   - alertmangerconfig.yml
-  - alerts.yml
